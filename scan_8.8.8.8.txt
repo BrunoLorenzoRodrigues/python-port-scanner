@@ -1,0 +1,6 @@
+Resultados do Scan - Alvo: 8.8.8.8
+----------------------------------------
+[+] Porta 53 ABERTA | Serviço: domain | Banner: 
+----------------------------------------
+Total Abertas: 1 | Total Fechadas: 35
+Tempo total: 0.51 segundos
