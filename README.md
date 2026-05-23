@@ -1,8 +1,10 @@
 # python-port-scanner
 Trabalho de Enumeração de Rede - Port Scanner em Python
 Bruno Lorenzo
+
 Enzo Goldner
-Mtheus Carrasco
+
+Matheus Carrasco
 
 Objetivo: O projeto consistiu no desenvolvimento de uma ferramenta de Enumeração de Rede (Port Scanner) construída do zero em Python, utilizando a biblioteca socket para interagir com a rede e testar a conectividade TCP.
 
