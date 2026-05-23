@@ -1,0 +1,14 @@
+Resultados do Scan - Alvo: 192.168.56.102
+----------------------------------------
+[+] Porta 25 ABERTA | Serviço: smtp | Banner: 220 metasploitable.localdomain ESMTP Postfix (Ubun
+[+] Porta 80 ABERTA | Serviço: http | Banner: <html><head><title>Metasploitable2 - Linux</title>
+[+] Porta 53 ABERTA | Serviço: domain | Banner: Nenhum banner retornado
+[+] Porta 111 ABERTA | Serviço: sunrpc | Banner: Nenhum banner retornado
+[+] Porta 139 ABERTA | Serviço: netbios-ssn | Banner: Nenhum banner retornado
+[+] Porta 514 ABERTA | Serviço: cmd | Banner: getnameinfo: Temporary failure in name resolution
+[+] Porta 513 ABERTA | Serviço: login | Banner: Nenhum banner retornado
+[+] Porta 512 ABERTA | Serviço: exec | Banner: Where are you?
+[+] Porta 445 ABERTA | Serviço: microsoft-ds | Banner: Nenhum banner retornado
+----------------------------------------
+Total Abertas: 9 | Total Fechadas: 1015
+Tempo total: 10.52 segundos
